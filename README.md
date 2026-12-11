@@ -15,3 +15,5 @@ Create an accessible controller that most (if not all) people can use as an inpu
 5.	Create a Unity game capable of receiving the Arduino’s sensor data to control the character’s hands to act as a demonstration
 6.	Test and evaluate the prototype with it’s intended design. Includes input accuracy, setup time, and total component cost.
 7.	Document the construction process, software used, testing results and listing limitations of the controller to identify potential improvements for future developments.
+
+## Setup Instructions
